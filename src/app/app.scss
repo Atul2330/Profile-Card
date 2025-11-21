@@ -1,0 +1,26 @@
+.profile-card{
+    max-width: 400px;
+    margin: 5% auto;
+    padding:5%;
+    border:1px solid #ddd;
+    border-radius: 3%;
+    background-color: #f9f9f9;
+    box-shadow: 0 4px px rgba(0,0,0,0.1);
+}   
+
+h2{
+    text-align: center;
+    font-size: 200%;
+    margin-bottom: 7.5%;
+}
+
+p{
+    font-size: 100%;
+}
+
+input{
+    width: 90%;
+    padding: 2.5%;
+    margin: 2.5% auto;
+    font-size: 100%;
+}
